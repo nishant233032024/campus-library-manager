@@ -1,0 +1,33 @@
+=== a. Abstract class check ===
+TypeError: Can't instantiate abstract class LibraryItem without an implementation for abstract method 'late_fee'
+
+=== b. Borrowing and already-borrowed error ===
+Alice borrowed: ['Python 101']
+ValueError: 'Python 101' is not available: it is already borrowed.
+
+=== c. Borrow-limit error ===
+Bob borrowed: ['Tech Today']
+ValueError: Bob has reached the limit of 1 item(s).
+
+=== d. Not-borrowed error ===
+ValueError: Alice did not borrow 'OOP in Action'.
+
+=== e. Successful return with late fee ===
+Alice returned 'Python 101' 3 days late. Late fee: Rs 6
+Alice borrowed: []
+
+=== f. Polymorphism loop ===
+Book: Python 101 by A. Rao (ID 1)
+  Late fee for 3 days: Rs 6
+Magazine: Tech Today (Issue 42, ID 2)
+  Late fee for 3 days: Rs 3
+DVD: OOP in Action (90 minutes, ID 3)
+  Late fee for 3 days: Rs 15
+
+=== g. Encapsulation proof ===
+AttributeError: 'Book' object has no attribute '__available'
+book.is_available(): True
+
+=== h. Class attribute check ===
+LibraryItem.total_items = 3
+Book.total_items = 3
